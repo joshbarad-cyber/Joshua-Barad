@@ -3,121 +3,249 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Barad Interiors · Asheville, North Carolina</title>
-  <meta name="description" content="Barad Interiors creates timeless, character-rich homes for discerning clients in Asheville, North Carolina. High-end residential interior design rooted in English and French country tradition." />
+  <title>Peech Homes · Purposeful Efficient & Exemplary Curated Homes</title>
+  <meta name="description" content="Peech Design & Build creates purposeful, efficient, and exemplary curated homes in the Blue Ridge Mountains of North Carolina. Custom homes, renovations, and hospitality spaces designed to make you feel alive." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300;1,9..40,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader__inner">
+      <div class="loader__logo">PEECH</div>
+      <div class="loader__bar"><div class="loader__progress"></div></div>
+    </div>
+  </div>
+
   <!-- Navigation -->
   <nav class="nav" id="nav">
     <div class="nav__inner">
-      <a href="#hero" class="nav__logo">Barad Interiors</a>
+      <a href="#hero" class="nav__logo">
+        <span class="nav__logo-mark">P</span>
+        <span class="nav__logo-text">PEECH</span>
+      </a>
       <button class="nav__toggle" id="navToggle" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
       <ul class="nav__links" id="navLinks">
         <li><a href="#about">About</a></li>
-        <li><a href="#philosophy">Philosophy</a></li>
+        <li><a href="#services">Services</a></li>
         <li><a href="#process">Process</a></li>
-        <li><a href="#clients">Clients</a></li>
-        <li><a href="#partners">Partners</a></li>
-        <li><a href="#contact" class="nav__cta">Begin a Conversation</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#philosophy">Philosophy</a></li>
+        <li><a href="#contact" class="nav__cta">Start a Project</a></li>
       </ul>
     </div>
   </nav>
 
   <!-- Hero -->
   <section class="hero" id="hero">
-    <div class="hero__overlay"></div>
-    <div class="hero__content">
-      <p class="label hero__eyebrow">Asheville, North Carolina</p>
-      <h1 class="hero__title">Barad Interiors</h1>
-      <p class="hero__tagline">Timeless Interiors &middot; Character-Rich Homes<br>Designed to Last Generations</p>
-      <div class="hero__rule"></div>
-      <p class="hero__sub">Where English soul meets French polish.</p>
-      <a href="#about" class="btn btn--ghost">Discover the Studio</a>
+    <div class="hero__bg">
+      <div class="hero__gradient"></div>
+      <div class="hero__grid-overlay"></div>
     </div>
-    <a href="#about" class="hero__scroll" aria-label="Scroll down">
+    <div class="hero__content">
+      <div class="hero__badge">
+        <span class="hero__badge-line"></span>
+        <span class="hero__badge-text">Asheville, North Carolina</span>
+        <span class="hero__badge-line"></span>
+      </div>
+      <h1 class="hero__title">
+        <span class="hero__title-line">Purposeful</span>
+        <span class="hero__title-line hero__title-line--accent">Efficient &</span>
+        <span class="hero__title-line">Exemplary</span>
+        <span class="hero__title-line hero__title-line--italic">Curated Homes</span>
+      </h1>
+      <p class="hero__sub">Designing and building spaces that make people feel more alive.</p>
+      <div class="hero__actions">
+        <a href="#portfolio" class="btn btn--primary">View Our Work</a>
+        <a href="#contact" class="btn btn--ghost">Start a Project</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span class="hero__scroll-text">Scroll</span>
       <span class="hero__scroll-line"></span>
-    </a>
+    </div>
+    <div class="hero__stats">
+      <div class="hero__stat">
+        <span class="hero__stat-num" data-count="50">0</span><span class="hero__stat-plus">+</span>
+        <span class="hero__stat-label">Projects Completed</span>
+      </div>
+      <div class="hero__stat-divider"></div>
+      <div class="hero__stat">
+        <span class="hero__stat-num" data-count="15">0</span><span class="hero__stat-plus">+</span>
+        <span class="hero__stat-label">Years Experience</span>
+      </div>
+      <div class="hero__stat-divider"></div>
+      <div class="hero__stat">
+        <span class="hero__stat-label" style="margin-bottom:0;">NC Licensed</span>
+        <span class="hero__stat-sub">General Contractor</span>
+      </div>
+    </div>
   </section>
 
-  <!-- Positioning Banner -->
-  <div class="banner">
-    <p class="banner__text">&ldquo;Timeless, not trendy &mdash; designed for decades, not seasons.&rdquo;</p>
+  <!-- Marquee -->
+  <div class="marquee">
+    <div class="marquee__track">
+      <span>Custom Homes</span>
+      <span class="marquee__dot"></span>
+      <span>Renovations</span>
+      <span class="marquee__dot"></span>
+      <span>Hospitality Design</span>
+      <span class="marquee__dot"></span>
+      <span>Eco-Conscious Building</span>
+      <span class="marquee__dot"></span>
+      <span>Interior Design</span>
+      <span class="marquee__dot"></span>
+      <span>Experience Development</span>
+      <span class="marquee__dot"></span>
+      <span>Custom Homes</span>
+      <span class="marquee__dot"></span>
+      <span>Renovations</span>
+      <span class="marquee__dot"></span>
+      <span>Hospitality Design</span>
+      <span class="marquee__dot"></span>
+      <span>Eco-Conscious Building</span>
+      <span class="marquee__dot"></span>
+      <span>Interior Design</span>
+      <span class="marquee__dot"></span>
+      <span>Experience Development</span>
+      <span class="marquee__dot"></span>
+    </div>
   </div>
 
   <!-- About -->
   <section class="section about" id="about">
-    <div class="container container--split">
-      <div class="about__image-wrap">
-        <div class="about__image about__image--placeholder">
-          <div class="about__image-inner">
-            <p class="label">The Studio</p>
+    <div class="container">
+      <div class="section__header">
+        <span class="section__num">01</span>
+        <span class="section__label">About</span>
+      </div>
+      <div class="about__grid">
+        <div class="about__content">
+          <h2 class="h2">We don't just build homes.<br>We create <em>experiences.</em></h2>
+          <p class="text-lg">Peech Design & Build is a full-service design and construction firm rooted in the Blue Ridge Mountains of North Carolina. Founded by Shawn Verbrugghe, we bring together architecture, interior design, and expert craftsmanship under one roof.</p>
+          <p class="text-body">Our name says it all: <strong>P</strong>urposeful, <strong>E</strong>fficient & <strong>E</strong>xemplary <strong>C</strong>urated <strong>H</strong>omes. Every project we touch is guided by these principles &mdash; from custom mountain residences to immersive hospitality spaces.</p>
+          <div class="about__values">
+            <div class="about__value">
+              <div class="about__value-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              </div>
+              <div>
+                <h4>Purposeful</h4>
+                <p>Every design decision serves a reason</p>
+              </div>
+            </div>
+            <div class="about__value">
+              <div class="about__value-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              </div>
+              <div>
+                <h4>Efficient</h4>
+                <p>Streamlined process, zero wasted effort</p>
+              </div>
+            </div>
+            <div class="about__value">
+              <div class="about__value-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+              <div>
+                <h4>Exemplary</h4>
+                <p>Uncompromising quality in every detail</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about__visual">
+          <div class="about__image-stack">
+            <div class="about__img about__img--1">
+              <div class="about__img-placeholder">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+                <span>Custom Home Design</span>
+              </div>
+            </div>
+            <div class="about__img about__img--2">
+              <div class="about__img-placeholder">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+                <span>Interior Detail</span>
+              </div>
+            </div>
+          </div>
+          <div class="about__experience-badge">
+            <span class="about__exp-num">15+</span>
+            <span class="about__exp-text">Years of<br>Experience</span>
           </div>
         </div>
       </div>
-      <div class="about__text">
-        <p class="label">01 &middot; About the Studio</p>
-        <h2 class="heading-display">A Home That Feels Genuinely Lived&nbsp;In</h2>
-        <p class="body-text">Barad Interiors is a high-end residential interior design studio founded by Carrie Jordan Barad. We create layered, character-rich interiors rooted in the traditions of English and French country design &mdash; spaces that are elegant, colorful, livable, and built to endure for 20 to 30 years.</p>
-        <p class="body-text">We are not a trend-driven studio. We do not chase Instagram aesthetics or seasonal fads. We are in the business of creating homes &mdash; genuinely beautiful, deeply personal spaces that reflect the lives of the people who inhabit them.</p>
-        <div class="divider"></div>
-        <blockquote class="pullquote">
-          &ldquo;Barad Interiors creates timeless, character-rich homes for discerning clients who understand that great design is an investment &mdash; not a trend.&rdquo;
-        </blockquote>
-      </div>
     </div>
   </section>
 
-  <!-- Origin -->
-  <section class="section origin">
-    <div class="container container--narrow">
-      <p class="label centered">02 &middot; Our Origin</p>
-      <h2 class="heading-display centered">A Sensibility Shaped by Two&nbsp;Continents</h2>
-      <p class="body-text centered">Carrie&rsquo;s design sensibility was shaped by a childhood in Fairfield County, Connecticut, surrounded by impeccable decorators, antique shops, and homes with genuine character. Her British maternal grandparents gave her an early love of eclectic English interiors. Living and working in New York, Madrid, and Paris deepened her appreciation for layered elegance, old-world craftsmanship, and the art of making a space feel truly inhabited.</p>
-      <p class="body-text centered">That background &mdash; part New England colonial, part British eccentric, part Continental polish &mdash; is the lens through which every Barad Interiors project is conceived.</p>
-    </div>
-  </section>
-
-  <!-- Intersection: English x French -->
-  <section class="section intersection" id="philosophy">
+  <!-- Services -->
+  <section class="section section--dark services" id="services">
     <div class="container">
-      <p class="label centered">03 &middot; The Design Synthesis</p>
-      <h2 class="heading-display centered">Where Two Great Traditions&nbsp;Meet</h2>
-      <div class="intersection__grid">
-        <div class="intersection__card intersection__card--english">
-          <div class="intersection__card-header">
-            <p class="label">English Country</p>
-            <p class="intersection__qualities">Eccentric &middot; Layered &middot; Personal</p>
+      <div class="section__header section__header--light">
+        <span class="section__num">02</span>
+        <span class="section__label">Services</span>
+      </div>
+      <h2 class="h2 h2--light">What we do best.</h2>
+      <div class="services__grid">
+        <div class="service-card">
+          <div class="service-card__num">01</div>
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
           </div>
-          <ul class="intersection__list">
-            <li>Rich, unexpected color</li>
-            <li>Collected-over-time aesthetic</li>
-            <li>Books, botanicals, chinoiserie</li>
-            <li>Warmth and wit</li>
-            <li>Imperfectly perfect character</li>
+          <h3 class="service-card__title">Custom Home Design & Build</h3>
+          <p class="service-card__text">From concept to keys. We design and build custom homes that reflect your lifestyle, optimized for the mountain landscape and built to last generations.</p>
+          <ul class="service-card__list">
+            <li>Architectural Design</li>
+            <li>New Construction</li>
+            <li>Mountain-Optimized Builds</li>
+            <li>Energy-Efficient Systems</li>
           </ul>
         </div>
-        <div class="intersection__center">
-          <div class="intersection__monogram">B</div>
-          <p class="intersection__synthesis">The soul and character of English country, refined and polished by French sensibility.</p>
-        </div>
-        <div class="intersection__card intersection__card--french">
-          <div class="intersection__card-header">
-            <p class="label">French Country</p>
-            <p class="intersection__qualities">Polished &middot; Elegant &middot; Refined</p>
+        <div class="service-card">
+          <div class="service-card__num">02</div>
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/><path d="M2 12h20"/></svg>
           </div>
-          <ul class="intersection__list">
-            <li>Tailored silhouettes</li>
-            <li>Linen, stone, aged wood</li>
-            <li>Restrained elegance</li>
-            <li>Quality over quantity</li>
-            <li>Timeless over trendy</li>
+          <h3 class="service-card__title">Renovations & Remodels</h3>
+          <p class="service-card__text">Breathing new life into existing spaces. We transform homes with smart layouts, premium finishes, and attention to every last detail.</p>
+          <ul class="service-card__list">
+            <li>Full-Home Renovations</li>
+            <li>Kitchen & Bath Design</li>
+            <li>Structural Modifications</li>
+            <li>Historic Preservation</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-card__num">03</div>
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <h3 class="service-card__title">Hospitality & Experience Design</h3>
+          <p class="service-card__text">Creating immersive spaces for short-term rentals, boutique hotels, and resort properties that captivate guests and drive premium returns.</p>
+          <ul class="service-card__list">
+            <li>STR Design & Optimization</li>
+            <li>Boutique Hospitality</li>
+            <li>Guest Experience Strategy</li>
+            <li>Revenue-Driven Design</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-card__num">04</div>
+          <div class="service-card__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v18"/><path d="M5.5 8.5L12 3l6.5 5.5"/><rect x="4" y="14" width="4" height="7"/><rect x="10" y="11" width="4" height="10"/><rect x="16" y="8" width="4" height="13"/></svg>
+          </div>
+          <h3 class="service-card__title">Sustainable & Efficient Building</h3>
+          <p class="service-card__text">Eco-conscious construction that doesn't sacrifice beauty. We integrate energy-efficient systems, sustainable materials, and smart home technology.</p>
+          <ul class="service-card__list">
+            <li>Energy-Efficient Design</li>
+            <li>Sustainable Materials</li>
+            <li>Smart Home Integration</li>
+            <li>Solar & Green Systems</li>
           </ul>
         </div>
       </div>
@@ -127,143 +255,356 @@
   <!-- Process -->
   <section class="section process" id="process">
     <div class="container">
-      <p class="label centered">04 &middot; How We Work</p>
-      <h2 class="heading-display centered">The Client Experience</h2>
-      <p class="body-text centered process__intro">Every Barad Interiors project follows a curated, client-centered process designed to feel as beautiful as the end result. We believe the journey of designing a home should be joyful &mdash; not stressful.</p>
-      <div class="process__steps">
-        <div class="process__step">
-          <div class="process__step-num">01</div>
-          <div class="process__step-body">
-            <h3 class="process__step-title">Discovery</h3>
-            <p class="process__step-text">A virtual consultation to understand the client, their space, and their vision. We get to know them before we design for them.</p>
+      <div class="section__header">
+        <span class="section__num">03</span>
+        <span class="section__label">Process</span>
+      </div>
+      <div class="process__top">
+        <h2 class="h2">From vision to reality.<br>Seamlessly.</h2>
+        <p class="text-lg">Our integrated design-build process eliminates the gap between your architect and your contractor. One team, one vision, one seamless experience.</p>
+      </div>
+      <div class="process__timeline">
+        <div class="process__line"></div>
+        <div class="process__step" data-step="1">
+          <div class="process__step-marker">
+            <span>01</span>
+          </div>
+          <div class="process__step-content">
+            <h3>Discovery & Vision</h3>
+            <p>We start with a deep-dive consultation to understand your goals, lifestyle, budget, and the soul of the project. No detail is too small.</p>
           </div>
         </div>
-        <div class="process__step">
-          <div class="process__step-num">02</div>
-          <div class="process__step-body">
-            <h3 class="process__step-title">Scope &amp; Proposal</h3>
-            <p class="process__step-text">A customized scope and flat-fee proposal, aligned to the project&rsquo;s scale and ambition. No surprises.</p>
+        <div class="process__step" data-step="2">
+          <div class="process__step-marker">
+            <span>02</span>
+          </div>
+          <div class="process__step-content">
+            <h3>Design & Planning</h3>
+            <p>Our design team creates detailed plans, 3D renderings, material selections, and a comprehensive budget. You see exactly what you're getting before we break ground.</p>
           </div>
         </div>
-        <div class="process__step">
-          <div class="process__step-num">03</div>
-          <div class="process__step-body">
-            <h3 class="process__step-title">Concept Development</h3>
-            <p class="process__step-text">Initial concepts, floor plans, and a preliminary budget outline ensure full alignment before selections begin.</p>
+        <div class="process__step" data-step="3">
+          <div class="process__step-marker">
+            <span>03</span>
+          </div>
+          <div class="process__step-content">
+            <h3>Approvals & Permits</h3>
+            <p>We handle all municipal approvals, engineering requirements, and permitting. You stay informed without the headaches.</p>
           </div>
         </div>
-        <div class="process__step">
-          <div class="process__step-num">04</div>
-          <div class="process__step-body">
-            <h3 class="process__step-title">Design Presentation</h3>
-            <p class="process__step-text">Clients join us in the studio for a beautifully prepared presentation: drawings, wall treatments, floor plans, and curated samples of fabrics, finishes, and materials.</p>
+        <div class="process__step" data-step="4">
+          <div class="process__step-marker">
+            <span>04</span>
+          </div>
+          <div class="process__step-content">
+            <h3>Build & Craft</h3>
+            <p>Expert craftsmen bring the design to life. Weekly updates, transparent communication, and meticulous quality control at every stage.</p>
           </div>
         </div>
-        <div class="process__step">
-          <div class="process__step-num">05</div>
-          <div class="process__step-body">
-            <h3 class="process__step-title">Procurement &amp; Execution</h3>
-            <p class="process__step-text">We manage every detail. Clients sit back while we handle sourcing, coordination, and delivery.</p>
+        <div class="process__step" data-step="5">
+          <div class="process__step-marker">
+            <span>05</span>
           </div>
-        </div>
-        <div class="process__step">
-          <div class="process__step-num">06</div>
-          <div class="process__step-body">
-            <h3 class="process__step-title">The Grand Reveal</h3>
-            <p class="process__step-text">We style the home to perfection. Every detail considered. Every finish in its place. Then we celebrate &mdash; with a well-earned toast.</p>
+          <div class="process__step-content">
+            <h3>Reveal & Handover</h3>
+            <p>The moment you've been waiting for. We walk you through every detail of your finished space, ensuring everything exceeds expectations.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Client Archetypes -->
-  <section class="section clients" id="clients">
+  <!-- Portfolio -->
+  <section class="section section--muted portfolio" id="portfolio">
     <div class="container">
-      <p class="label centered">05 &middot; Who We Serve</p>
-      <h2 class="heading-display centered">Our Clients</h2>
-      <p class="body-text centered clients__intro">Barad Interiors attracts discerning clients who understand the difference between decoration and design &mdash; and who have the vision and patience to invest in the latter.</p>
-      <div class="clients__grid">
-        <div class="client-card">
-          <div class="client-card__num">I</div>
-          <h3 class="client-card__title">The New Build Buyer</h3>
-          <p class="client-card__text">A successful professional whose beautifully constructed home feels cold, blank, and impersonal. They want it softened, warmed, and brought to life &mdash; without losing its quality or value. They trust an expert to guide them through a process they find overwhelming.</p>
+      <div class="section__header">
+        <span class="section__num">04</span>
+        <span class="section__label">Portfolio</span>
+      </div>
+      <div class="portfolio__top">
+        <h2 class="h2">Selected projects.</h2>
+        <p class="text-lg">A selection of homes and spaces we've designed and built across the Blue Ridge Mountains.</p>
+      </div>
+      <div class="portfolio__grid">
+        <div class="portfolio__item portfolio__item--wide">
+          <div class="portfolio__img">
+            <div class="portfolio__placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+              <span>Mountain Custom Home</span>
+            </div>
+          </div>
+          <div class="portfolio__info">
+            <span class="portfolio__tag">Custom Home</span>
+            <h3>Blue Ridge Mountain Retreat</h3>
+            <p>4,200 sq ft &middot; Old Fort, NC</p>
+          </div>
         </div>
-        <div class="client-card">
-          <div class="client-card__num">II</div>
-          <h3 class="client-card__title">The Renovation Client</h3>
-          <p class="client-card__text">An established homeowner with an older property they love and want to invest in. They want to enrich its existing character, modernize its livability, and ensure it retains its soul. They see design as an act of stewardship.</p>
+        <div class="portfolio__item">
+          <div class="portfolio__img">
+            <div class="portfolio__placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+              <span>Modern Renovation</span>
+            </div>
+          </div>
+          <div class="portfolio__info">
+            <span class="portfolio__tag">Renovation</span>
+            <h3>Asheville Modern Remodel</h3>
+            <p>2,800 sq ft &middot; Asheville, NC</p>
+          </div>
         </div>
-        <div class="client-card">
-          <div class="client-card__num">III</div>
-          <h3 class="client-card__title">The Empty Nester</h3>
-          <p class="client-card__text">A couple ready to finally invest in a home that reflects who they are now. They have refined taste, a clear sense of what they want, and are looking for a designer they can trust &mdash; someone who truly listens.</p>
+        <div class="portfolio__item">
+          <div class="portfolio__img">
+            <div class="portfolio__placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+              <span>Hospitality Space</span>
+            </div>
+          </div>
+          <div class="portfolio__info">
+            <span class="portfolio__tag">Hospitality</span>
+            <h3>Wunderland Resort Cabins</h3>
+            <p>Eco-Adventure Resort &middot; Old Fort, NC</p>
+          </div>
         </div>
-        <div class="client-card">
-          <div class="client-card__num">IV</div>
-          <h3 class="client-card__title">The STR Investor</h3>
-          <p class="client-card__text">A property investor who understands that great design drives revenue. They want a home that photographs beautifully, commands premium nightly rates, and stands apart from generic inventory. They see design as a business investment.</p>
+        <div class="portfolio__item portfolio__item--wide">
+          <div class="portfolio__img">
+            <div class="portfolio__placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+              <span>Sustainable Build</span>
+            </div>
+          </div>
+          <div class="portfolio__info">
+            <span class="portfolio__tag">Sustainable Build</span>
+            <h3>Net-Zero Mountain Home</h3>
+            <p>3,600 sq ft &middot; Black Mountain, NC</p>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Partners -->
-  <section class="section partners" id="partners">
+  <!-- Philosophy -->
+  <section class="section philosophy" id="philosophy">
     <div class="container">
-      <p class="label centered">06 &middot; Referral Partners</p>
-      <h2 class="heading-display centered">Built on Trusted&nbsp;Relationships</h2>
-      <div class="partners__grid">
-        <div class="partner-block">
-          <h3 class="partner-block__title">For Builders</h3>
-          <div class="divider divider--gold"></div>
-          <p class="body-text">Your homes are beautifully built. Barad Interiors ensures they are beautifully finished. We are your turnkey design partner for clients who need someone to make the home feel lived-in and personal &mdash; before they move in. We protect and enhance the value of your work.</p>
-          <p class="partner-block__value">We make your builds photograph better, sell faster, and generate better referrals for you.</p>
+      <div class="section__header">
+        <span class="section__num">05</span>
+        <span class="section__label">Philosophy</span>
+      </div>
+      <div class="philosophy__grid">
+        <div class="philosophy__content">
+          <h2 class="h2">Spaces that make people feel <em>more alive.</em></h2>
+          <p class="text-lg">We believe great design isn't about trends or showing off. It's about creating environments that genuinely improve how you live, work, and connect.</p>
+          <blockquote class="philosophy__quote">
+            <p>&ldquo;I love designing and building spaces that make people feel more alive. That's the north star for everything we do.&rdquo;</p>
+            <cite>&mdash; Shawn Verbrugghe, Founder</cite>
+          </blockquote>
         </div>
-        <div class="partners__divider-vertical"></div>
-        <div class="partner-block">
-          <h3 class="partner-block__title">For Realtors</h3>
-          <div class="divider divider--gold"></div>
-          <p class="body-text">Your clients trust you with their most significant financial decision. Barad Interiors is the design partner you refer when clients need to either fall in love with a property or maximize its value before listing. We make the homes in your portfolio genuinely exceptional.</p>
-          <p class="partner-block__value">We help your clients see the home&rsquo;s potential, and we help your listings stand out in a crowded market.</p>
+        <div class="philosophy__principles">
+          <div class="principle">
+            <div class="principle__num">01</div>
+            <div class="principle__body">
+              <h3>Design With Purpose</h3>
+              <p>Every element earns its place. We don't add for the sake of adding &mdash; we design with intention, ensuring every choice serves the people who live there.</p>
+            </div>
+          </div>
+          <div class="principle">
+            <div class="principle__num">02</div>
+            <div class="principle__body">
+              <h3>Build to Last</h3>
+              <p>Quality materials, expert craftsmanship, and systems designed for decades &mdash; not seasons. We build homes that age gracefully.</p>
+            </div>
+          </div>
+          <div class="principle">
+            <div class="principle__num">03</div>
+            <div class="principle__body">
+              <h3>Respect the Land</h3>
+              <p>The Blue Ridge Mountains aren't just a backdrop &mdash; they're a partner. We design with the landscape, not against it, using sustainable practices throughout.</p>
+            </div>
+          </div>
+          <div class="principle">
+            <div class="principle__num">04</div>
+            <div class="principle__body">
+              <h3>Immersive Experiences</h3>
+              <p>A home should be more than shelter. It should be an experience that elevates daily life &mdash; from the morning light to the evening view.</p>
+            </div>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- CTA -->
-  <section class="section cta-section" id="contact">
-    <div class="cta-section__overlay"></div>
-    <div class="cta-section__content">
-      <p class="label centered">Begin the Conversation</p>
-      <h2 class="heading-display centered cta-section__heading">The kind of home that gets<br>more beautiful with&nbsp;time.</h2>
-      <p class="body-text centered cta-section__text">Every great home begins with a conversation. We would love to hear about your space, your vision, and what you hope your home will feel like for the next 20 years.</p>
-      <a href="mailto:hello@baradinteriors.com" class="btn btn--primary">hello@baradinteriors.com</a>
-      <p class="cta-section__location">Asheville, North Carolina</p>
+  <!-- Testimonials -->
+  <section class="section section--dark testimonials">
+    <div class="container">
+      <div class="testimonials__inner">
+        <div class="testimonials__label">
+          <span class="section__num section__num--light">06</span>
+          <span class="section__label section__label--light">Testimonials</span>
+        </div>
+        <div class="testimonials__slider" id="testimonialSlider">
+          <div class="testimonial active">
+            <blockquote>
+              <p>&ldquo;Shawn and his team transformed our vision into something we couldn't have imagined. The attention to detail, the communication throughout the build, and the final result exceeded every expectation.&rdquo;</p>
+            </blockquote>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">JR</div>
+              <div>
+                <strong>Mountain Home Client</strong>
+                <span>Old Fort, NC</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial">
+            <blockquote>
+              <p>&ldquo;Working with Peech was a completely different experience from any contractor we've used before. They truly understand what it means to design and build as one integrated process.&rdquo;</p>
+            </blockquote>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">MK</div>
+              <div>
+                <strong>Renovation Client</strong>
+                <span>Asheville, NC</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial">
+            <blockquote>
+              <p>&ldquo;Our rental property went from average to extraordinary. The design choices Peech made drove our nightly rate up significantly, and guests consistently mention the quality and thoughtfulness of the space.&rdquo;</p>
+            </blockquote>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">ST</div>
+              <div>
+                <strong>Hospitality Client</strong>
+                <span>Black Mountain, NC</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonials__nav">
+          <button class="testimonials__btn" id="prevTestimonial" aria-label="Previous testimonial">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
+          </button>
+          <div class="testimonials__dots" id="testimonialDots">
+            <span class="active"></span>
+            <span></span>
+            <span></span>
+          </div>
+          <button class="testimonials__btn" id="nextTestimonial" aria-label="Next testimonial">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="contact__grid">
+        <div class="contact__info">
+          <div class="section__header">
+            <span class="section__num">07</span>
+            <span class="section__label">Contact</span>
+          </div>
+          <h2 class="h2">Let's build something<br><em>extraordinary.</em></h2>
+          <p class="text-lg">Every great project starts with a conversation. Tell us about your vision and let's explore what's possible together.</p>
+          <div class="contact__details">
+            <div class="contact__detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <strong>Location</strong>
+                <span>Asheville &amp; Old Fort, North Carolina</span>
+              </div>
+            </div>
+            <div class="contact__detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:hello@peechhomes.com">hello@peechhomes.com</a>
+              </div>
+            </div>
+            <div class="contact__detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+              <div>
+                <strong>Memberships</strong>
+                <span>Builders Association of the Blue Ridge Mountains</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact__form-wrap">
+          <form class="contact__form" id="contactForm">
+            <div class="form__group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="John Smith" required />
+            </div>
+            <div class="form__group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            </div>
+            <div class="form__group">
+              <label for="project">Project Type</label>
+              <select id="project" name="project" required>
+                <option value="" disabled selected>Select a project type</option>
+                <option value="custom-home">Custom Home Build</option>
+                <option value="renovation">Renovation / Remodel</option>
+                <option value="hospitality">Hospitality / STR Design</option>
+                <option value="sustainable">Sustainable / Eco Build</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form__group">
+              <label for="message">Tell Us About Your Vision</label>
+              <textarea id="message" name="message" rows="5" placeholder="Describe your project, timeline, and any details you'd like to share..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+          </form>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- Footer -->
   <footer class="footer">
     <div class="footer__inner">
-      <div class="footer__brand">
-        <p class="footer__logo">Barad Interiors</p>
-        <p class="footer__tagline">Timeless Interiors &middot; Character-Rich Homes<br>Designed to Last Generations</p>
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <span class="footer__logo-mark">P</span>
+            <span class="footer__logo-text">PEECH</span>
+          </div>
+          <p class="footer__tagline">Purposeful Efficient & Exemplary<br>Curated Homes</p>
+        </div>
+        <div class="footer__nav">
+          <div class="footer__col">
+            <h4>Company</h4>
+            <a href="#about">About</a>
+            <a href="#philosophy">Philosophy</a>
+            <a href="#process">Process</a>
+          </div>
+          <div class="footer__col">
+            <h4>Services</h4>
+            <a href="#services">Custom Homes</a>
+            <a href="#services">Renovations</a>
+            <a href="#services">Hospitality</a>
+          </div>
+          <div class="footer__col">
+            <h4>Connect</h4>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+            <a href="mailto:hello@peechhomes.com">Email Us</a>
+          </div>
+        </div>
       </div>
-      <div class="footer__links">
-        <a href="#about">About</a>
-        <a href="#philosophy">Philosophy</a>
-        <a href="#process">Process</a>
-        <a href="#clients">Clients</a>
-        <a href="#partners">Partners</a>
-        <a href="mailto:hello@baradinteriors.com">Contact</a>
-      </div>
-      <div class="footer__copy">
-        <p>baradinteriors.com &middot; Asheville, North Carolina</p>
-        <p>&copy; 2026 Barad Interiors. All rights reserved.</p>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Peech Design & Build LLC. All rights reserved.</p>
+        <p>Asheville &amp; Old Fort, North Carolina &middot; NC Licensed General Contractor</p>
       </div>
     </div>
   </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
 
   <script src="script.js"></script>
 </body>
