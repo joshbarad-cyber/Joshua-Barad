@@ -291,20 +291,8 @@ h3 {
   justify-content: center;
   overflow: hidden;
   background-color: var(--green-dark);
-  background-image:
-    repeating-linear-gradient(
-      135deg,
-      rgba(184, 150, 90, 0.03) 0px,
-      rgba(184, 150, 90, 0.03) 1px,
-      transparent 1px,
-      transparent 60px
-    ),
-    linear-gradient(
-      160deg,
-      var(--green-dark) 0%,
-      #1a2e26 50%,
-      #0f1f1a 100%
-    );
+  background-size: cover;
+  background-position: center;
 }
 
 /* Botanical decorative element */
@@ -324,8 +312,8 @@ h3 {
   inset: 0;
   background: linear-gradient(
     to bottom,
-    rgba(15, 31, 26, 0.1) 0%,
-    rgba(15, 31, 26, 0.3) 100%
+    rgba(15, 31, 26, 0.45) 0%,
+    rgba(15, 31, 26, 0.65) 100%
   );
 }
 
@@ -420,6 +408,75 @@ h3 {
 }
 
 /* ============================================================
+   PORTFOLIO
+   ============================================================ */
+.portfolio {
+  background: var(--cream-dark);
+}
+
+.portfolio__intro {
+  margin-top: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+
+.portfolio__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 280px;
+  gap: 10px;
+}
+
+.portfolio__item {
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--green-dark);
+}
+
+.portfolio__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.portfolio__item:hover img {
+  transform: scale(1.04);
+}
+
+.portfolio__item--tall {
+  grid-row: span 2;
+}
+
+.portfolio__item--wide {
+  grid-column: span 2;
+}
+
+@media (max-width: 900px) {
+  .portfolio__grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 220px;
+  }
+
+  .portfolio__item--wide {
+    grid-column: span 1;
+  }
+}
+
+@media (max-width: 640px) {
+  .portfolio__grid {
+    grid-template-columns: 1fr;
+    grid-auto-rows: 260px;
+  }
+
+  .portfolio__item--tall,
+  .portfolio__item--wide {
+    grid-row: span 1;
+    grid-column: span 1;
+  }
+}
+
+/* ============================================================
    ABOUT
    ============================================================ */
 .about {
@@ -432,43 +489,17 @@ h3 {
 
 .about__image {
   aspect-ratio: 4/5;
-  background: linear-gradient(145deg, var(--green-dark), #2a4038);
   border-radius: var(--radius);
   overflow: hidden;
   box-shadow: var(--shadow);
   position: relative;
 }
 
-/* Decorative frame inset */
-.about__image::before {
-  content: '';
-  position: absolute;
-  inset: 14px;
-  border: 1px solid rgba(184, 150, 90, 0.3);
-  pointer-events: none;
-  z-index: 1;
-}
-
-.about__image::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(ellipse at 40% 60%, rgba(196, 144, 122, 0.15) 0%, transparent 60%),
-    radial-gradient(ellipse at 70% 20%, rgba(184, 150, 90, 0.1) 0%, transparent 40%);
-}
-
-.about__image-inner {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: flex-end;
-  padding: var(--space-md);
-  z-index: 2;
-}
-
-.about__image-inner .label {
-  color: rgba(184, 150, 90, 0.7);
+.about__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .about__text { padding-block: var(--space-sm); }
