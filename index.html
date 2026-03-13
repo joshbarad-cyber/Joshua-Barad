@@ -15,18 +15,15 @@
   <!-- Navigation -->
   <nav class="nav" id="nav">
     <div class="nav__inner">
-      <a href="#hero" class="nav__logo">Barad Interiors</a>
+      <a href="index.html" class="nav__logo">Barad Interiors</a>
       <button class="nav__toggle" id="navToggle" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
       <ul class="nav__links" id="navLinks">
-        <li><a href="#about">About</a></li>
-        <li><a href="#portfolio">Portfolio</a></li>
-        <li><a href="#philosophy">Philosophy</a></li>
-        <li><a href="#process">Process</a></li>
-        <li><a href="#clients">Clients</a></li>
-        <li><a href="#partners">Partners</a></li>
-        <li><a href="#contact" class="nav__cta">Begin a Conversation</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html" class="nav__cta">Begin a Conversation</a></li>
       </ul>
     </div>
   </nav>
@@ -40,9 +37,9 @@
       <p class="hero__tagline">Timeless Interiors &middot; Character-Rich Homes<br>Designed to Last Generations</p>
       <div class="hero__rule"></div>
       <p class="hero__sub">Where English soul meets French polish.</p>
-      <a href="#about" class="btn btn--ghost">Discover the Studio</a>
+      <a href="about.html" class="btn btn--ghost">Discover the Studio</a>
     </div>
-    <a href="#about" class="hero__scroll" aria-label="Scroll down">
+    <a href="#about-teaser" class="hero__scroll" aria-label="Scroll down">
       <span class="hero__scroll-line"></span>
     </a>
   </section>
@@ -52,230 +49,78 @@
     <p class="banner__text">&ldquo;Timeless, not trendy &mdash; designed for decades, not seasons.&rdquo;</p>
   </div>
 
-  <!-- About -->
-  <section class="section about" id="about">
-    <div class="container container--split">
-      <div class="about__image-wrap">
-        <div class="about__image">
-          <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/837cf021-32b9-4d55-a53e-08ff3eba9392/DSC_1382.jpg?format=2500w" alt="Carrie Jordan Barad - Barad Interiors studio" />
-        </div>
-      </div>
-      <div class="about__text">
-        <p class="label">01 &middot; About the Studio</p>
-        <h2 class="heading-display">A Home That Feels Genuinely Lived&nbsp;In</h2>
-        <p class="body-text">Barad Interiors is a high-end residential interior design studio founded by Carrie Jordan Barad. We create layered, character-rich interiors rooted in the traditions of English and French country design &mdash; spaces that are elegant, colorful, livable, and built to endure for 20 to 30 years.</p>
-        <p class="body-text">We are not a trend-driven studio. We do not chase Instagram aesthetics or seasonal fads. We are in the business of creating homes &mdash; genuinely beautiful, deeply personal spaces that reflect the lives of the people who inhabit them.</p>
-        <div class="divider"></div>
-        <blockquote class="pullquote">
-          &ldquo;Barad Interiors creates timeless, character-rich homes for discerning clients who understand that great design is an investment &mdash; not a trend.&rdquo;
-        </blockquote>
-      </div>
+  <!-- About Teaser: editorial split (image left, text right) -->
+  <div class="editorial" id="about-teaser">
+    <div class="editorial__img">
+      <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/837cf021-32b9-4d55-a53e-08ff3eba9392/DSC_1382.jpg?format=2500w" alt="Carrie Jordan Barad — founder, Barad Interiors" loading="eager" />
     </div>
-  </section>
-
-  <!-- Origin -->
-  <section class="section origin">
-    <div class="container container--narrow">
-      <p class="label centered">02 &middot; Our Origin</p>
-      <h2 class="heading-display centered">A Sensibility Shaped by Two&nbsp;Continents</h2>
-      <p class="body-text centered">Carrie&rsquo;s design sensibility was shaped by a childhood in Fairfield County, Connecticut, surrounded by impeccable decorators, antique shops, and homes with genuine character. Her British maternal grandparents gave her an early love of eclectic English interiors. Living and working in New York, Madrid, and Paris deepened her appreciation for layered elegance, old-world craftsmanship, and the art of making a space feel truly inhabited.</p>
-      <p class="body-text centered">That background &mdash; part New England colonial, part British eccentric, part Continental polish &mdash; is the lens through which every Barad Interiors project is conceived.</p>
+    <div class="editorial__body">
+      <p class="label">01 &middot; About the Studio</p>
+      <h2 class="heading-display">A Home That Feels Genuinely Lived&nbsp;In</h2>
+      <p class="body-text">Barad Interiors is a high-end residential interior design studio founded by Carrie Jordan Barad. We create layered, character-rich interiors rooted in the traditions of English and French country design &mdash; spaces that are elegant, colorful, livable, and built to endure.</p>
+      <p class="body-text">We are not a trend-driven studio. We are in the business of creating homes &mdash; genuinely beautiful, deeply personal spaces that reflect the lives of the people who inhabit them.</p>
+      <div class="divider"></div>
+      <a href="about.html" class="btn btn--outline">Meet Carrie</a>
     </div>
-  </section>
+  </div>
 
-  <!-- Portfolio -->
-  <section class="section portfolio" id="portfolio">
+  <!-- Full-bleed image break -->
+  <div class="img-break">
+    <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/202a5418-f685-451f-8ca3-a6a56a3de72c/DSC_9125.jpg?format=2500w" alt="Tennessee Cabin — living room" loading="lazy" />
+  </div>
+
+  <!-- Portfolio Preview -->
+  <section class="section" id="portfolio-preview" style="background: var(--cream-dark);">
     <div class="container">
       <p class="label centered">02 &middot; Selected Work</p>
-      <h2 class="heading-display centered">Portfolio</h2>
-      <p class="body-text centered portfolio__intro">A selection of completed projects from our residential interior design studio &mdash; each home layered with character, color, and craftsmanship built to last.</p>
+      <h2 class="heading-display centered">From the Portfolio</h2>
+      <p class="body-text centered" style="margin-top: var(--space-md); margin-bottom: var(--space-xl);">Each project is a collaboration &mdash; a conversation between Carrie&rsquo;s design sensibility and the life her client wants to live.</p>
       <div class="portfolio__grid">
         <div class="portfolio__item portfolio__item--tall">
-          <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/80ea28ab-51cb-496a-9832-25e3aa22b2da/151-hilltop-road-black-mountain-20-edit.jpg?format=2500w" alt="Black Mountain Cabin living room" loading="lazy" />
+          <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/80ea28ab-51cb-496a-9832-25e3aa22b2da/151-hilltop-road-black-mountain-20-edit.jpg?format=2500w" alt="Black Mountain Cabin — living room" loading="lazy" />
         </div>
         <div class="portfolio__item">
-          <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/f5cd5217-b8e4-4475-953d-4baf7dc7682e/CAM1877.jpg?format=2500w" alt="Black Mountain Cabin interior detail" loading="lazy" />
+          <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/48a5cffb-89bd-421b-82e6-7d8cdcbb1e89/DSC_1560.jpg?format=2500w" alt="Black Mountain Cabin — kitchen" loading="lazy" />
         </div>
         <div class="portfolio__item">
-          <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/9bf2d016-dd17-4060-992d-ebf797ce44fe/DSC_1506.jpg?format=2500w" alt="Black Mountain Cabin bedroom" loading="lazy" />
-        </div>
-        <div class="portfolio__item portfolio__item--wide">
-          <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/48a5cffb-89bd-421b-82e6-7d8cdcbb1e89/DSC_1560.jpg?format=2500w" alt="Black Mountain Cabin kitchen" loading="lazy" />
+          <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/e4d48078-2c45-45d9-9b0f-1f4d6b0367aa/DSC_9134.jpg?format=2500w" alt="Tennessee Cabin — interior" loading="lazy" />
         </div>
         <div class="portfolio__item">
-          <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/17bdb9ff-3e4c-46a5-97ec-735da633a59b/CAM1463.jpg?format=2500w" alt="Black Mountain Cabin dining" loading="lazy" />
-        </div>
-        <div class="portfolio__item portfolio__item--tall">
-          <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/9a738817-f25b-4817-8792-578d56198927/DSC_9158.jpg?format=2500w" alt="Tennessee Cabin interior" loading="lazy" />
+          <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/f5cd5217-b8e4-4475-953d-4baf7dc7682e/CAM1877.jpg?format=2500w" alt="Interior detail" loading="lazy" />
         </div>
         <div class="portfolio__item">
-          <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/b42af7d5-6958-44d2-aeb3-ae77d5cb76ea/CAM1771.jpg?format=2500w" alt="Black Mountain Cabin lounge" loading="lazy" />
+          <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/25ec9be0-58a7-4348-839d-a30832580ddf/DSC_9188.jpg?format=2500w" alt="Tennessee Cabin — interior" loading="lazy" />
         </div>
-        <div class="portfolio__item">
-          <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/165c6da3-5ed4-42b2-9c99-d2fd9461dff9/DSC_1462.jpg?format=2500w" alt="Black Mountain Cabin detail" loading="lazy" />
-        </div>
-        <div class="portfolio__item portfolio__item--wide">
-          <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/ccb5227d-9b7b-400b-a32e-4911bd73fd9d/CAM1919.jpg?format=2500w" alt="Black Mountain Cabin outdoor living" loading="lazy" />
-        </div>
-        <div class="portfolio__item">
-          <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/fca2e1be-49e9-44de-9036-72f56e9b52a1/CAM1783.jpg?format=2500w" alt="Black Mountain Cabin fireplace" loading="lazy" />
-        </div>
-        <div class="portfolio__item">
-          <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/202a5418-f685-451f-8ca3-a6a56a3de72c/DSC_9125.jpg?format=2500w" alt="Tennessee Cabin living" loading="lazy" />
-        </div>
-        <div class="portfolio__item">
-          <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/fb59cd30-ffd3-4af8-aa54-47bbc7ef1567/DSC_9179.jpg?format=2500w" alt="Tennessee Cabin bedroom" loading="lazy" />
-        </div>
+      </div>
+      <div style="text-align: center; margin-top: var(--space-xl);">
+        <a href="portfolio.html" class="btn btn--outline">View All Work</a>
       </div>
     </div>
   </section>
 
-  <!-- Intersection: English x French -->
-  <section class="section intersection" id="philosophy">
-    <div class="container">
-      <p class="label centered">03 &middot; The Design Synthesis</p>
-      <h2 class="heading-display centered">Where Two Great Traditions&nbsp;Meet</h2>
-      <div class="intersection__grid">
-        <div class="intersection__card intersection__card--english">
-          <div class="intersection__card-header">
-            <p class="label">English Country</p>
-            <p class="intersection__qualities">Eccentric &middot; Layered &middot; Personal</p>
-          </div>
-          <ul class="intersection__list">
-            <li>Rich, unexpected color</li>
-            <li>Collected-over-time aesthetic</li>
-            <li>Books, botanicals, chinoiserie</li>
-            <li>Warmth and wit</li>
-            <li>Imperfectly perfect character</li>
-          </ul>
-        </div>
-        <div class="intersection__center">
-          <div class="intersection__monogram">B</div>
-          <p class="intersection__synthesis">The soul and character of English country, refined and polished by French sensibility.</p>
-        </div>
-        <div class="intersection__card intersection__card--french">
-          <div class="intersection__card-header">
-            <p class="label">French Country</p>
-            <p class="intersection__qualities">Polished &middot; Elegant &middot; Refined</p>
-          </div>
-          <ul class="intersection__list">
-            <li>Tailored silhouettes</li>
-            <li>Linen, stone, aged wood</li>
-            <li>Restrained elegance</li>
-            <li>Quality over quantity</li>
-            <li>Timeless over trendy</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
+  <!-- Full-bleed image break -->
+  <div class="img-break">
+    <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/ccb5227d-9b7b-400b-a32e-4911bd73fd9d/CAM1919.jpg?format=2500w" alt="Black Mountain Cabin — outdoor living" loading="lazy" />
+  </div>
 
-  <!-- Process -->
-  <section class="section process" id="process">
-    <div class="container">
-      <p class="label centered">04 &middot; How We Work</p>
-      <h2 class="heading-display centered">The Client Experience</h2>
-      <p class="body-text centered process__intro">Every Barad Interiors project follows a curated, client-centered process designed to feel as beautiful as the end result. We believe the journey of designing a home should be joyful &mdash; not stressful.</p>
-      <div class="process__steps">
-        <div class="process__step">
-          <div class="process__step-num">01</div>
-          <div class="process__step-body">
-            <h3 class="process__step-title">Discovery</h3>
-            <p class="process__step-text">A virtual consultation to understand the client, their space, and their vision. We get to know them before we design for them.</p>
-          </div>
-        </div>
-        <div class="process__step">
-          <div class="process__step-num">02</div>
-          <div class="process__step-body">
-            <h3 class="process__step-title">Scope &amp; Proposal</h3>
-            <p class="process__step-text">A customized scope and flat-fee proposal, aligned to the project&rsquo;s scale and ambition. No surprises.</p>
-          </div>
-        </div>
-        <div class="process__step">
-          <div class="process__step-num">03</div>
-          <div class="process__step-body">
-            <h3 class="process__step-title">Concept Development</h3>
-            <p class="process__step-text">Initial concepts, floor plans, and a preliminary budget outline ensure full alignment before selections begin.</p>
-          </div>
-        </div>
-        <div class="process__step">
-          <div class="process__step-num">04</div>
-          <div class="process__step-body">
-            <h3 class="process__step-title">Design Presentation</h3>
-            <p class="process__step-text">Clients join us in the studio for a beautifully prepared presentation: drawings, wall treatments, floor plans, and curated samples of fabrics, finishes, and materials.</p>
-          </div>
-        </div>
-        <div class="process__step">
-          <div class="process__step-num">05</div>
-          <div class="process__step-body">
-            <h3 class="process__step-title">Procurement &amp; Execution</h3>
-            <p class="process__step-text">We manage every detail. Clients sit back while we handle sourcing, coordination, and delivery.</p>
-          </div>
-        </div>
-        <div class="process__step">
-          <div class="process__step-num">06</div>
-          <div class="process__step-body">
-            <h3 class="process__step-title">The Grand Reveal</h3>
-            <p class="process__step-text">We style the home to perfection. Every detail considered. Every finish in its place. Then we celebrate &mdash; with a well-earned toast.</p>
-          </div>
-        </div>
-      </div>
+  <!-- Services Teaser: editorial split (text left, image right) -->
+  <div class="editorial editorial--reversed">
+    <div class="editorial__img">
+      <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/b42af7d5-6958-44d2-aeb3-ae77d5cb76ea/CAM1771.jpg?format=2500w" alt="Interior detail — lounge" loading="lazy" />
     </div>
-  </section>
+    <div class="editorial__body editorial__body--alt">
+      <p class="label">03 &middot; How We Work</p>
+      <h2 class="heading-display">A Process as Beautiful as the End&nbsp;Result</h2>
+      <p class="body-text">From first conversation to grand reveal, every Barad Interiors project is curated, client-centered, and designed to feel joyful &mdash; not stressful. We believe the journey of designing a home should be as remarkable as the home itself.</p>
+      <div class="divider"></div>
+      <a href="services.html" class="btn btn--outline">Our Process</a>
+    </div>
+  </div>
 
-  <!-- Client Archetypes -->
-  <section class="section clients" id="clients">
-    <div class="container">
-      <p class="label centered">05 &middot; Who We Serve</p>
-      <h2 class="heading-display centered">Our Clients</h2>
-      <p class="body-text centered clients__intro">Barad Interiors attracts discerning clients who understand the difference between decoration and design &mdash; and who have the vision and patience to invest in the latter.</p>
-      <div class="clients__grid">
-        <div class="client-card">
-          <div class="client-card__num">I</div>
-          <h3 class="client-card__title">The New Build Buyer</h3>
-          <p class="client-card__text">A successful professional whose beautifully constructed home feels cold, blank, and impersonal. They want it softened, warmed, and brought to life &mdash; without losing its quality or value. They trust an expert to guide them through a process they find overwhelming.</p>
-        </div>
-        <div class="client-card">
-          <div class="client-card__num">II</div>
-          <h3 class="client-card__title">The Renovation Client</h3>
-          <p class="client-card__text">An established homeowner with an older property they love and want to invest in. They want to enrich its existing character, modernize its livability, and ensure it retains its soul. They see design as an act of stewardship.</p>
-        </div>
-        <div class="client-card">
-          <div class="client-card__num">III</div>
-          <h3 class="client-card__title">The Empty Nester</h3>
-          <p class="client-card__text">A couple ready to finally invest in a home that reflects who they are now. They have refined taste, a clear sense of what they want, and are looking for a designer they can trust &mdash; someone who truly listens.</p>
-        </div>
-        <div class="client-card">
-          <div class="client-card__num">IV</div>
-          <h3 class="client-card__title">The STR Investor</h3>
-          <p class="client-card__text">A property investor who understands that great design drives revenue. They want a home that photographs beautifully, commands premium nightly rates, and stands apart from generic inventory. They see design as a business investment.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Partners -->
-  <section class="section partners" id="partners">
-    <div class="container">
-      <p class="label centered">06 &middot; Referral Partners</p>
-      <h2 class="heading-display centered">Built on Trusted&nbsp;Relationships</h2>
-      <div class="partners__grid">
-        <div class="partner-block">
-          <h3 class="partner-block__title">For Builders</h3>
-          <div class="divider divider--gold"></div>
-          <p class="body-text">Your homes are beautifully built. Barad Interiors ensures they are beautifully finished. We are your turnkey design partner for clients who need someone to make the home feel lived-in and personal &mdash; before they move in. We protect and enhance the value of your work.</p>
-          <p class="partner-block__value">We make your builds photograph better, sell faster, and generate better referrals for you.</p>
-        </div>
-        <div class="partners__divider-vertical"></div>
-        <div class="partner-block">
-          <h3 class="partner-block__title">For Realtors</h3>
-          <div class="divider divider--gold"></div>
-          <p class="body-text">Your clients trust you with their most significant financial decision. Barad Interiors is the design partner you refer when clients need to either fall in love with a property or maximize its value before listing. We make the homes in your portfolio genuinely exceptional.</p>
-          <p class="partner-block__value">We help your clients see the home&rsquo;s potential, and we help your listings stand out in a crowded market.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+  <!-- Full-bleed image break -->
+  <div class="img-break img-break--short">
+    <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/1a4573f6-eb92-46ae-b3f5-b226c9754baf/151-hilltop-road-black-mountain-30.jpg?format=2500w" alt="Black Mountain Cabin" loading="lazy" />
+  </div>
 
   <!-- CTA -->
   <section class="section cta-section" id="contact">
@@ -284,7 +129,7 @@
       <p class="label centered">Begin the Conversation</p>
       <h2 class="heading-display centered cta-section__heading">The kind of home that gets<br>more beautiful with&nbsp;time.</h2>
       <p class="body-text centered cta-section__text">Every great home begins with a conversation. We would love to hear about your space, your vision, and what you hope your home will feel like for the next 20 years.</p>
-      <a href="mailto:hello@baradinteriors.com" class="btn btn--primary">hello@baradinteriors.com</a>
+      <a href="contact.html" class="btn btn--primary">Begin a Conversation</a>
       <p class="cta-section__location">Asheville, North Carolina</p>
     </div>
   </section>
@@ -297,13 +142,10 @@
         <p class="footer__tagline">Timeless Interiors &middot; Character-Rich Homes<br>Designed to Last Generations</p>
       </div>
       <div class="footer__links">
-        <a href="#about">About</a>
-        <a href="#portfolio">Portfolio</a>
-        <a href="#philosophy">Philosophy</a>
-        <a href="#process">Process</a>
-        <a href="#clients">Clients</a>
-        <a href="#partners">Partners</a>
-        <a href="mailto:hello@baradinteriors.com">Contact</a>
+        <a href="about.html">About</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
       </div>
       <div class="footer__copy">
         <p>baradinteriors.com &middot; Asheville, North Carolina</p>
