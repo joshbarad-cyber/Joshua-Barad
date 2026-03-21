@@ -1,159 +1,153 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Barad Interiors · Asheville, North Carolina</title>
-  <meta name="description" content="Barad Interiors creates timeless, character-rich homes for discerning clients in Asheville, North Carolina. High-end residential interior design rooted in English and French country tradition." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barad Interiors | Asheville Interior Designer</title>
+  <meta name="description" content="Barad Interiors is a residential interior design studio in Asheville, North Carolina. We create homes with soul, warmth, and a story to tell.">
+  <meta property="og:title" content="Barad Interiors | Asheville Interior Designer">
+  <meta property="og:description" content="Layered. Joyful. Character-rich. Residential interior design in Asheville, North Carolina.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://baradinteriors.com">
+  <meta property="og:image" content="https://placehold.co/1200x630/2C4A3E/F5EFE0?text=Barad+Interiors">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Barad Interiors",
+    "description": "Residential interior design studio in Asheville, North Carolina.",
+    "url": "https://baradinteriors.com",
+    "email": "baradinteriors@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Black Mountain",
+      "addressRegion": "NC",
+      "addressCountry": "US"
+    },
+    "areaServed": ["Asheville", "Black Mountain", "Weaverville", "Hendersonville", "Fairview", "Western North Carolina"],
+    "priceRange": "$$",
+    "image": "https://placehold.co/1200x630/2C4A3E/F5EFE0?text=Barad+Interiors"
+  }
+  </script>
 </head>
 <body>
 
-  <!-- Navigation -->
-  <nav class="nav" id="nav">
-    <div class="nav__inner">
-      <a href="index.html" class="nav__logo">Barad Interiors</a>
-      <button class="nav__toggle" id="navToggle" aria-label="Open menu">
-        <span></span><span></span><span></span>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="site-logo"><a href="/">Barad Interiors</a></div>
+      <nav class="nav-links">
+        <a href="/portfolio/">Portfolio</a>
+        <a href="/services/">Services</a>
+        <a href="/about/">About</a>
+        <a href="/inquire/">Inquire</a>
+      </nav>
+      <button class="hamburger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
       </button>
-      <ul class="nav__links" id="navLinks">
-        <li><a href="about.html">About</a></li>
-        <li><a href="portfolio.html">Portfolio</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="contact.html" class="nav__cta">Begin a Conversation</a></li>
-      </ul>
     </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <nav class="mobile-nav">
+    <a href="/">Home</a>
+    <a href="/portfolio/">Portfolio</a>
+    <a href="/services/">Services</a>
+    <a href="/about/">About</a>
+    <a href="/inquire/">Inquire</a>
   </nav>
 
   <!-- Hero -->
-  <section class="hero" id="hero" style="background-image: url('https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/9a738817-f25b-4817-8792-578d56198927/DSC_9158.jpg?format=2500w'); background-size: cover; background-position: center;">
+  <section class="hero hero--full">
+    <div class="hero__image">
+      <!-- REPLACE: home/hero.jpg -->
+      <img src="https://placehold.co/1400x800/2C4A3E/F5EFE0?text=Hero+Image" alt="Barad Interiors - residential interior design">
+    </div>
     <div class="hero__overlay"></div>
     <div class="hero__content">
-      <p class="label hero__eyebrow">Asheville, North Carolina</p>
-      <h1 class="hero__title">Barad Interiors</h1>
-      <p class="hero__tagline">Timeless Interiors &middot; Character-Rich Homes<br>Designed to Last Generations</p>
-      <div class="hero__rule"></div>
-      <p class="hero__sub">Where English soul meets French polish.</p>
-      <a href="about.html" class="btn btn--ghost">Discover the Studio</a>
+      <h1>Barad Interiors</h1>
+      <p>Layered. Joyful. Character-rich.</p>
     </div>
-    <a href="#about-teaser" class="hero__scroll" aria-label="Scroll down">
-      <span class="hero__scroll-line"></span>
-    </a>
   </section>
 
-  <!-- Positioning Banner -->
-  <div class="banner">
-    <p class="banner__text">&ldquo;Timeless, not trendy &mdash; designed for decades, not seasons.&rdquo;</p>
-  </div>
-
-  <!-- About Teaser: editorial split (image left, text right) -->
-  <div class="editorial" id="about-teaser">
-    <div class="editorial__img">
-      <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/837cf021-32b9-4d55-a53e-08ff3eba9392/DSC_1382.jpg?format=2500w" alt="Carrie Jordan Barad — founder, Barad Interiors" loading="eager" />
+  <!-- Intro -->
+  <section class="section--cream">
+    <div class="container--narrow text-center">
+      <div class="fade-in">
+        <p class="label-text mb-3">Black Mountain / Asheville, North Carolina</p>
+        <h2 class="mb-4">Homes with soul, warmth, and a story to tell</h2>
+        <p class="text-large">Barad Interiors is a residential interior design studio in Asheville, North Carolina. We create homes with soul, warmth, and a story to tell.</p>
+        <div class="divider" style="margin: 2rem auto;"></div>
+        <p class="label-text">New Builds. Renovations. Existing Homes.</p>
+      </div>
     </div>
-    <div class="editorial__body">
-      <p class="label">01 &middot; About the Studio</p>
-      <h2 class="heading-display">A Home That Feels Genuinely Lived&nbsp;In</h2>
-      <p class="body-text">Barad Interiors is a high-end residential interior design studio founded by Carrie Jordan Barad. We create layered, character-rich interiors rooted in the traditions of English and French country design &mdash; spaces that are elegant, colorful, livable, and built to endure.</p>
-      <p class="body-text">We are not a trend-driven studio. We are in the business of creating homes &mdash; genuinely beautiful, deeply personal spaces that reflect the lives of the people who inhabit them.</p>
-      <div class="divider"></div>
-      <a href="about.html" class="btn btn--outline">Meet Carrie</a>
-    </div>
-  </div>
+  </section>
 
-  <!-- Full-bleed image break -->
-  <div class="img-break">
-    <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/202a5418-f685-451f-8ca3-a6a56a3de72c/DSC_9125.jpg?format=2500w" alt="Tennessee Cabin — living room" loading="lazy" />
-  </div>
-
-  <!-- Portfolio Preview -->
-  <section class="section" id="portfolio-preview" style="background: var(--cream-dark);">
+  <!-- Featured Work -->
+  <section>
     <div class="container">
-      <p class="label centered">02 &middot; Selected Work</p>
-      <h2 class="heading-display centered">From the Portfolio</h2>
-      <p class="body-text centered" style="margin-top: var(--space-md); margin-bottom: var(--space-xl);">Each project is a collaboration &mdash; a conversation between Carrie&rsquo;s design sensibility and the life her client wants to live.</p>
-      <div class="portfolio__grid">
-        <div class="portfolio__item portfolio__item--tall">
-          <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/80ea28ab-51cb-496a-9832-25e3aa22b2da/151-hilltop-road-black-mountain-20-edit.jpg?format=2500w" alt="Black Mountain Cabin — living room" loading="lazy" />
-        </div>
-        <div class="portfolio__item">
-          <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/48a5cffb-89bd-421b-82e6-7d8cdcbb1e89/DSC_1560.jpg?format=2500w" alt="Black Mountain Cabin — kitchen" loading="lazy" />
-        </div>
-        <div class="portfolio__item">
-          <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/e4d48078-2c45-45d9-9b0f-1f4d6b0367aa/DSC_9134.jpg?format=2500w" alt="Tennessee Cabin — interior" loading="lazy" />
-        </div>
-        <div class="portfolio__item">
-          <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/f5cd5217-b8e4-4475-953d-4baf7dc7682e/CAM1877.jpg?format=2500w" alt="Interior detail" loading="lazy" />
-        </div>
-        <div class="portfolio__item">
-          <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/25ec9be0-58a7-4348-839d-a30832580ddf/DSC_9188.jpg?format=2500w" alt="Tennessee Cabin — interior" loading="lazy" />
-        </div>
+      <div class="fade-in">
+        <p class="label-text mb-3">Selected Work</p>
+        <h2 class="mb-6">Recent Projects</h2>
       </div>
-      <div style="text-align: center; margin-top: var(--space-xl);">
-        <a href="portfolio.html" class="btn btn--outline">View All Work</a>
+      <div class="portfolio-grid fade-in">
+        <a href="/portfolio/country-cottage/" class="portfolio-card">
+          <!-- REPLACE: portfolio/country-cottage/thumb.jpg -->
+          <img src="https://placehold.co/800x600/B8965A/F5EFE0?text=Country+Cottage" alt="Black Mountain Cottage project">
+          <div class="portfolio-card__overlay">
+            <h3>Black Mountain Cottage</h3>
+          </div>
+        </a>
+        <a href="/portfolio/mountain-cabin/" class="portfolio-card">
+          <!-- REPLACE: portfolio/mountain-cabin/thumb.jpg -->
+          <img src="https://placehold.co/800x600/2C4A3E/F5EFE0?text=Mountain+Cabin" alt="Black Mountain Cabin project">
+          <div class="portfolio-card__overlay">
+            <h3>Black Mountain Cabin</h3>
+          </div>
+        </a>
       </div>
     </div>
   </section>
-
-  <!-- Full-bleed image break -->
-  <div class="img-break">
-    <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/ccb5227d-9b7b-400b-a32e-4911bd73fd9d/CAM1919.jpg?format=2500w" alt="Black Mountain Cabin — outdoor living" loading="lazy" />
-  </div>
-
-  <!-- Services Teaser: editorial split (text left, image right) -->
-  <div class="editorial editorial--reversed">
-    <div class="editorial__img">
-      <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/b42af7d5-6958-44d2-aeb3-ae77d5cb76ea/CAM1771.jpg?format=2500w" alt="Interior detail — lounge" loading="lazy" />
-    </div>
-    <div class="editorial__body editorial__body--alt">
-      <p class="label">03 &middot; How We Work</p>
-      <h2 class="heading-display">A Process as Beautiful as the End&nbsp;Result</h2>
-      <p class="body-text">From first conversation to grand reveal, every Barad Interiors project is curated, client-centered, and designed to feel joyful &mdash; not stressful. We believe the journey of designing a home should be as remarkable as the home itself.</p>
-      <div class="divider"></div>
-      <a href="services.html" class="btn btn--outline">Our Process</a>
-    </div>
-  </div>
-
-  <!-- Full-bleed image break -->
-  <div class="img-break img-break--short">
-    <img src="https://images.squarespace-cdn.com/content/v1/63f7e80c9f5ce553031ab9cc/1a4573f6-eb92-46ae-b3f5-b226c9754baf/151-hilltop-road-black-mountain-30.jpg?format=2500w" alt="Black Mountain Cabin" loading="lazy" />
-  </div>
 
   <!-- CTA -->
-  <section class="section cta-section" id="contact">
-    <div class="cta-section__overlay"></div>
-    <div class="cta-section__content">
-      <p class="label centered">Begin the Conversation</p>
-      <h2 class="heading-display centered cta-section__heading">The kind of home that gets<br>more beautiful with&nbsp;time.</h2>
-      <p class="body-text centered cta-section__text">Every great home begins with a conversation. We would love to hear about your space, your vision, and what you hope your home will feel like for the next 20 years.</p>
-      <a href="contact.html" class="btn btn--primary">Begin a Conversation</a>
-      <p class="cta-section__location">Asheville, North Carolina</p>
+  <section class="section--green cta-section">
+    <div class="container--narrow fade-in">
+      <h2>Curious whether there's a fit?</h2>
+      <p>We'd love to hear about your project.</p>
+      <a href="/inquire/" class="btn btn--cream mt-4">Get in Touch</a>
     </div>
   </section>
 
   <!-- Footer -->
-  <footer class="footer">
-    <div class="footer__inner">
-      <div class="footer__brand">
-        <p class="footer__logo">Barad Interiors</p>
-        <p class="footer__tagline">Timeless Interiors &middot; Character-Rich Homes<br>Designed to Last Generations</p>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="site-logo">Barad Interiors</span>
+          <p class="mt-2">Residential interior design in<br>Black Mountain and Asheville, NC</p>
+          <p class="mt-2"><a href="mailto:baradinteriors@gmail.com">baradinteriors@gmail.com</a></p>
+        </div>
+        <div class="footer-links">
+          <a href="/portfolio/">Portfolio</a>
+          <a href="/services/">Services</a>
+          <a href="/about/">About</a>
+          <a href="/inquire/">Inquire</a>
+        </div>
       </div>
-      <div class="footer__links">
-        <a href="about.html">About</a>
-        <a href="portfolio.html">Portfolio</a>
-        <a href="services.html">Services</a>
-        <a href="contact.html">Contact</a>
-      </div>
-      <div class="footer__copy">
-        <p>baradinteriors.com &middot; Asheville, North Carolina</p>
-        <p>&copy; 2026 Barad Interiors. All rights reserved.</p>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Barad Interiors. All rights reserved.</span>
+        <span>Black Mountain, North Carolina</span>
       </div>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
